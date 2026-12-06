@@ -20,7 +20,8 @@ The implementation consists of the following stages:
 
 ### Block Diagram
 
-_Add the photograph of your hand-drawn differential DAC block diagram here._
+<img width="880" height="597" alt="image" src="https://github.com/user-attachments/assets/366208fd-b096-44cf-8af6-26d26ec08373" />
+
 
 ## 3. Mathematical Calculations
 
