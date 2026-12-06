@@ -227,5 +227,3 @@ Second-DAC-Channel-Differential-Output/
 │
 └── README.md
 ```
-
-*Note: Add your actual block diagram photograph and handwritten calculation PDF to the repository before final submission.*
