@@ -20,8 +20,7 @@ The implementation consists of the following stages:
 
 ### Block Diagram
 
-<img width="880" height="597" alt="image" src="https://github.com/user-attachments/assets/366208fd-b096-44cf-8af6-26d26ec08373" />
-
+<img width="430" height="267" alt="image" src="https://github.com/user-attachments/assets/29c9bb21-68db-4442-8eab-a86e3df618da" />
 
 ## 3. Mathematical Calculations
 
@@ -94,7 +93,13 @@ D=511.5
 Since the DAC accepts integer digital codes, the zero crossing occurs between codes **511 and 512**.
 
 Handwritten Calculations and Design:
-[Task 23.pdf](https://github.com/user-attachments/files/35918236/Task.23.pdf)
+
+<img width="1100" height="1600" alt="image" src="https://github.com/user-attachments/assets/a2bd7ca5-9553-42ee-b621-98fbe55a7973" />
+
+<img width="866" height="1280" alt="image" src="https://github.com/user-attachments/assets/6d215dec-9e8f-4a8b-b029-1f3d12f7fa51" />
+
+<img width="857" height="1280" alt="image" src="https://github.com/user-attachments/assets/844a7490-ffae-4fe8-890a-62f47686af51" />
+
 
 ## 4. RTL Implementation
 
@@ -202,6 +207,12 @@ Two DAC channels generate complementary analog outputs. Subtracting these output
 - Connected the two digital values to separate DAC instances.
 - Added the differential output calculation.
 - Updated the testbench to observe the additional signals.
+
+### Handwritten Answers
+
+The handwritten answers to the three design questions are provided below.
+
+<img width="876" height="1280" alt="image" src="https://github.com/user-attachments/assets/ad882625-2da8-43dd-8cff-371881937c88" />
 
 ## 8. Conclusion
 
